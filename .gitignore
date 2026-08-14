@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# logs
+*.log
+npm-debug.log*
+
+# env / secrets (백엔드 붙일 때 사용)
+.env
+.env.local
+*.pem
+
+# db (SQLite 등, 백엔드 단계에서)
+*.sqlite
+*.db
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# build output
+dist/
+build/
+target/

@@ -1,0 +1,3800 @@
+{
+  "brands": [
+    {
+      "brand": "Macallan",
+      "kr": "맥캘란",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12 Sherry Oak",
+          "kr": "12 셰리오크",
+          "p": 3,
+          "note": "유러피언 셰리 오크, 클래식 스타일"
+        },
+        {
+          "en": "12 Double Cask",
+          "kr": "12 더블캐스크",
+          "p": 3,
+          "note": "미국+유럽 셰리 오크"
+        },
+        {
+          "en": "12 Triple Cask",
+          "kr": "12 트리플캐스크",
+          "p": 3,
+          "note": "가장 가벼운 입문용"
+        },
+        {
+          "en": "15 Double Cask",
+          "kr": "15 더블캐스크",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "18 Sherry Oak",
+          "kr": "18 셰리오크",
+          "p": 5,
+          "note": "가장 상징적인 18년"
+        },
+        {
+          "en": "18 Double Cask",
+          "kr": "18 더블캐스크",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "25 Sherry Oak",
+          "kr": "25 셰리오크",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "30 Sherry Oak",
+          "kr": "30 셰리오크",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "Rare Cask",
+          "kr": "레어 캐스크",
+          "p": 5,
+          "note": "NAS, 셰리 캐스크"
+        },
+        {
+          "en": "Classic Cut",
+          "kr": "클래식 컷",
+          "p": 4,
+          "note": "연간 한정, 캐스크 스트렝스"
+        }
+      ]
+    },
+    {
+      "brand": "Glenfiddich",
+      "kr": "글렌피딕",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "세계 판매 1위 싱글몰트"
+        },
+        {
+          "en": "14 Bourbon Barrel",
+          "kr": "14 버번 배럴",
+          "p": 3,
+          "note": "미국 시장용, 뉴오크 마감"
+        },
+        {
+          "en": "15 Solera",
+          "kr": "15 솔레라",
+          "p": 3,
+          "note": "솔레라 배트 숙성"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 4,
+          "note": "올로로소+버번 캐스크"
+        },
+        {
+          "en": "21 Gran Reserva",
+          "kr": "21 그란 레제르바",
+          "p": 5,
+          "note": "럼 캐스크 마감"
+        },
+        {
+          "en": "Project XX",
+          "kr": "프로젝트 XX",
+          "p": 3,
+          "note": "실험 시리즈, 20인 선정"
+        },
+        {
+          "en": "IPA Experiment",
+          "kr": "IPA 익스페리먼트",
+          "p": 3,
+          "note": "IPA 맥주 캐스크"
+        },
+        {
+          "en": "Fire & Cane",
+          "kr": "파이어 앤 케인",
+          "p": 3,
+          "note": "피트+럼 캐스크"
+        }
+      ]
+    },
+    {
+      "brand": "Glenlivet",
+      "kr": "글렌리벳",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12 Double Oak",
+          "kr": "12 더블오크",
+          "p": 2,
+          "note": "스페이사이드 클래식"
+        },
+        {
+          "en": "14 Cognac Cask",
+          "kr": "14 코냑 캐스크",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "15 French Oak",
+          "kr": "15 프렌치 오크",
+          "p": 3,
+          "note": "리무쟁 오크 마감"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "21 Archive",
+          "kr": "21 아카이브",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "Founder’s Reserve",
+          "kr": "파운더스 리저브",
+          "p": 2,
+          "note": "NAS 입문용"
+        },
+        {
+          "en": "Nàdurra Oloroso",
+          "kr": "나두라 올로로소",
+          "p": 3,
+          "note": "캐스크 스트렝스"
+        }
+      ]
+    },
+    {
+      "brand": "Balvenie",
+      "kr": "발베니",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12 DoubleWood",
+          "kr": "12 더블우드",
+          "p": 3,
+          "note": "버번+셰리 캐스크"
+        },
+        {
+          "en": "12 Single Barrel",
+          "kr": "12 싱글 배럴",
+          "p": 4,
+          "note": "퍼스트필 버번"
+        },
+        {
+          "en": "14 Caribbean Cask",
+          "kr": "14 캐리비안 캐스크",
+          "p": 4,
+          "note": "럼 캐스크 마감"
+        },
+        {
+          "en": "15 Sherry Cask",
+          "kr": "15 셰리 캐스크",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "16 French Oak",
+          "kr": "16 프렌치 오크",
+          "p": 5,
+          "note": "피노 캐스크"
+        },
+        {
+          "en": "21 PortWood",
+          "kr": "21 포트우드",
+          "p": 5,
+          "note": "포트 파이프 마감"
+        },
+        {
+          "en": "25",
+          "kr": "25년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Glenmorangie",
+      "kr": "글렌모렌지",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "Original 10",
+          "kr": "오리지널 10",
+          "p": 3,
+          "note": "버번 캐스크, 시그니처"
+        },
+        {
+          "en": "12 Lasanta",
+          "kr": "12 라산타",
+          "p": 3,
+          "note": "올로로소+PX 셰리 마감"
+        },
+        {
+          "en": "14 Quinta Ruban",
+          "kr": "14 퀸타 루반",
+          "p": 3,
+          "note": "포트 캐스크 마감"
+        },
+        {
+          "en": "Nectar d’Or",
+          "kr": "넥타도르",
+          "p": 3,
+          "note": "소테른 캐스크 마감"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "Signet",
+          "kr": "시그넷",
+          "p": 5,
+          "note": "초콜릿 몰트, 하이엔드"
+        },
+        {
+          "en": "A Tale of Cake",
+          "kr": "테일 오브 케이크",
+          "p": 4,
+          "note": "토카이 캐스크 한정"
+        }
+      ]
+    },
+    {
+      "brand": "Dalmore",
+      "kr": "달모어",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "셰리+버번"
+        },
+        {
+          "en": "12 Sherry Cask Select",
+          "kr": "12 셰리 캐스크",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "15",
+          "kr": "15년",
+          "p": 4,
+          "note": "세 가지 셰리 캐스크"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "King Alexander III",
+          "kr": "킹 알렉산더 III",
+          "p": 5,
+          "note": "6종 캐스크 매링"
+        },
+        {
+          "en": "Cigar Malt Reserve",
+          "kr": "시가 몰트 리저브",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "GlenDronach",
+      "kr": "글렌드로낙",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12 Original",
+          "kr": "12 오리지널",
+          "p": 3,
+          "note": "PX+올로로소 셰리"
+        },
+        {
+          "en": "15 Revival",
+          "kr": "15 리바이벌",
+          "p": 4,
+          "note": "셰리 밤"
+        },
+        {
+          "en": "18 Allardice",
+          "kr": "18 알라다이스",
+          "p": 5,
+          "note": "올로로소 셰리"
+        },
+        {
+          "en": "21 Parliament",
+          "kr": "21 팔러먼트",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "Cask Strength",
+          "kr": "캐스크 스트렝스",
+          "p": 3,
+          "note": "배치 시리즈"
+        }
+      ]
+    },
+    {
+      "brand": "Aberlour",
+      "kr": "아벨라워",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12 Double Cask",
+          "kr": "12 더블 캐스크",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "14",
+          "kr": "14년",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "16 Double Cask",
+          "kr": "16 더블 캐스크",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "A’bunadh",
+          "kr": "아부나흐",
+          "p": 4,
+          "note": "올로로소, 캐스크 스트렝스"
+        }
+      ]
+    },
+    {
+      "brand": "GlenAllachie",
+      "kr": "글렌알라키",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "빌리 워커 셰리 스타일"
+        },
+        {
+          "en": "15",
+          "kr": "15년",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Glenfarclas",
+      "kr": "글렌파클라스",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "가성비 셰리"
+        },
+        {
+          "en": "15",
+          "kr": "15년",
+          "p": 4,
+          "note": "팬 최애"
+        },
+        {
+          "en": "21",
+          "kr": "21년",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "25",
+          "kr": "25년",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "105 Cask Strength",
+          "kr": "105 캐스크 스트렝스",
+          "p": 4,
+          "note": "60% ABV"
+        }
+      ]
+    },
+    {
+      "brand": "Highland Park",
+      "kr": "하이랜드 파크",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12 Viking Honour",
+          "kr": "12 바이킹 아너",
+          "p": 3,
+          "note": "가벼운 피트+셰리"
+        },
+        {
+          "en": "15 Viking Heart",
+          "kr": "15 바이킹 하트",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "18 Viking Pride",
+          "kr": "18 바이킹 프라이드",
+          "p": 5,
+          "note": "명작으로 평가"
+        },
+        {
+          "en": "Cask Strength",
+          "kr": "캐스크 스트렝스",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Oban",
+      "kr": "오반",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "14",
+          "kr": "14년",
+          "p": 4,
+          "note": "웨스트 하이랜드"
+        },
+        {
+          "en": "Little Bay",
+          "kr": "리틀 베이",
+          "p": 4,
+          "note": "NAS"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Springbank",
+      "kr": "스프링뱅크",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 4,
+          "note": "캠벨타운, 컬트"
+        },
+        {
+          "en": "12 Cask Strength",
+          "kr": "12년 캐스크 스트렝스",
+          "p": 5,
+          "note": "연간 배치, 매년 조금씩 다름"
+        },
+        {
+          "en": "15",
+          "kr": "15년",
+          "p": 5,
+          "note": "셰리 캐스크"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "21",
+          "kr": "21년",
+          "p": 5,
+          "note": "포트·럼 캐스크, 명작"
+        }
+      ]
+    },
+    {
+      "brand": "Singleton",
+      "kr": "싱글턴",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12 Dufftown",
+          "kr": "12 더프타운",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "15 Glendullan",
+          "kr": "15 글렌둘란",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Glengoyne",
+      "kr": "글렌고인",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 3,
+          "note": "무피트, 셰리"
+        },
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Aberfeldy",
+      "kr": "아버펠디",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "꿀 같은 하이랜드"
+        },
+        {
+          "en": "16",
+          "kr": "16년",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "21",
+          "kr": "21년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "BenRiach",
+      "kr": "벤리악",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "The Original 10",
+          "kr": "오리지널 10",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "The Twelve",
+          "kr": "12년",
+          "p": 3,
+          "note": "3종 캐스크"
+        },
+        {
+          "en": "The Smoky Ten",
+          "kr": "스모키 텐",
+          "p": 3,
+          "note": "피트"
+        }
+      ]
+    },
+    {
+      "brand": "Tomatin",
+      "kr": "토마틴",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "14 Port Wood",
+          "kr": "14 포트우드",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Arran",
+      "kr": "애런",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 3,
+          "note": "아일랜드 아란"
+        },
+        {
+          "en": "Sherry Cask",
+          "kr": "셰리 캐스크",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Old Pulteney",
+      "kr": "올드 풀트니",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "해양성, 짭짤함"
+        },
+        {
+          "en": "15",
+          "kr": "15년",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Auchentoshan",
+      "kr": "오켄토션",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "American Oak",
+          "kr": "아메리칸 오크",
+          "p": 2,
+          "note": "로우랜드 삼중증류"
+        },
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "Three Wood",
+          "kr": "쓰리 우드",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Mortlach",
+      "kr": "몰트락",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12 Wee Witchie",
+          "kr": "12 위 위치",
+          "p": 4,
+          "note": "2.81회 증류"
+        },
+        {
+          "en": "16 Distiller’s Dram",
+          "kr": "16 디스틸러스 드램",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "20 Cowie’s",
+          "kr": "20 코위스",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Cragganmore",
+      "kr": "크래건모어",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "클래식 스페이사이드"
+        },
+        {
+          "en": "Distillers Edition",
+          "kr": "디스틸러스 에디션",
+          "p": 4,
+          "note": "포트 마감"
+        }
+      ]
+    },
+    {
+      "brand": "Dalwhinnie",
+      "kr": "달위니",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "15",
+          "kr": "15년",
+          "p": 3,
+          "note": "꿀과 히더"
+        },
+        {
+          "en": "Distillers Edition",
+          "kr": "디스틸러스 에디션",
+          "p": 4,
+          "note": "올로로소 마감"
+        }
+      ]
+    },
+    {
+      "brand": "Ardbeg",
+      "kr": "아드벡",
+      "cat": "Peated Islay",
+      "country": "Scotland",
+      "icon": "🔥",
+      "exps": [
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 3,
+          "note": "피트 헤드 필수품"
+        },
+        {
+          "en": "Wee Beastie 5",
+          "kr": "위 비스티 5",
+          "p": 3,
+          "note": "어린 강펀치"
+        },
+        {
+          "en": "An Oa",
+          "kr": "안 오",
+          "p": 3,
+          "note": "부드러운 NAS"
+        },
+        {
+          "en": "Uigeadail",
+          "kr": "우가달",
+          "p": 4,
+          "note": "셰리+피트, 캐스크 스트렝스"
+        },
+        {
+          "en": "Corryvreckan",
+          "kr": "코리브레칸",
+          "p": 4,
+          "note": "강렬한 57.1%"
+        },
+        {
+          "en": "Traigh Bhan 19",
+          "kr": "트라이반 19",
+          "p": 5,
+          "note": "고숙성 배치 시리즈"
+        }
+      ]
+    },
+    {
+      "brand": "Laphroaig",
+      "kr": "라프로익",
+      "cat": "Peated Islay",
+      "country": "Scotland",
+      "icon": "🔥",
+      "exps": [
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 3,
+          "note": "약냄새·요오드 시그니처"
+        },
+        {
+          "en": "Quarter Cask",
+          "kr": "쿼터 캐스크",
+          "p": 3,
+          "note": "작은 캐스크, 진한 오크"
+        },
+        {
+          "en": "Lore",
+          "kr": "로어",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "10 Cask Strength",
+          "kr": "10 캐스크 스트렝스",
+          "p": 4,
+          "note": "배치 시리즈"
+        },
+        {
+          "en": "Triple Wood",
+          "kr": "트리플 우드",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Lagavulin",
+      "kr": "라가불린",
+      "cat": "Peated Islay",
+      "country": "Scotland",
+      "icon": "🔥",
+      "exps": [
+        {
+          "en": "16",
+          "kr": "16년",
+          "p": 4,
+          "note": "아일라의 왕"
+        },
+        {
+          "en": "8",
+          "kr": "8년",
+          "p": 3,
+          "note": "경쾌한 피트"
+        },
+        {
+          "en": "11 Offerman",
+          "kr": "11 오퍼먼",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "Distillers Edition",
+          "kr": "디스틸러스 에디션",
+          "p": 5,
+          "note": "PX 셰리 마감"
+        }
+      ]
+    },
+    {
+      "brand": "Bowmore",
+      "kr": "보모어",
+      "cat": "Peated Islay",
+      "country": "Scotland",
+      "icon": "🔥",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "균형 잡힌 피트"
+        },
+        {
+          "en": "15 Darkest",
+          "kr": "15 다크스트",
+          "p": 4,
+          "note": "셰리 마감"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "25",
+          "kr": "25년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Talisker",
+      "kr": "탈리스커",
+      "cat": "Peated Islay",
+      "country": "Scotland",
+      "icon": "🔥",
+      "exps": [
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 3,
+          "note": "스카이 섬, 후추 피트"
+        },
+        {
+          "en": "Storm",
+          "kr": "스톰",
+          "p": 3,
+          "note": "NAS"
+        },
+        {
+          "en": "57° North",
+          "kr": "57도 노스",
+          "p": 4,
+          "note": "57% 캐스크 스트렝스, 스카이 섬 위도에서 이름"
+        },
+        {
+          "en": "Distillers Edition",
+          "kr": "디스틸러스 에디션",
+          "p": 4,
+          "note": "아모로소 마감"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "25",
+          "kr": "25년",
+          "p": 5,
+          "note": "고숙성 한정"
+        }
+      ]
+    },
+    {
+      "brand": "Caol Ila",
+      "kr": "쿨일라",
+      "cat": "Peated Islay",
+      "country": "Scotland",
+      "icon": "🔥",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "해안가 피트"
+        },
+        {
+          "en": "Distillers Edition",
+          "kr": "디스틸러스 에디션",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "Moch",
+          "kr": "모크",
+          "p": 3,
+          "note": "NAS"
+        }
+      ]
+    },
+    {
+      "brand": "Bruichladdich",
+      "kr": "브룩라디",
+      "cat": "Peated Islay",
+      "country": "Scotland",
+      "icon": "🔥",
+      "exps": [
+        {
+          "en": "Classic Laddie",
+          "kr": "클래식 라디",
+          "p": 3,
+          "note": "무피트"
+        },
+        {
+          "en": "Islay Barley",
+          "kr": "아일라 발리",
+          "p": 4,
+          "note": "아일라산 보리, 무피트"
+        },
+        {
+          "en": "Port Charlotte 10",
+          "kr": "포트 샬럿 10",
+          "p": 4,
+          "note": "피트"
+        },
+        {
+          "en": "Octomore",
+          "kr": "옥토모어",
+          "p": 5,
+          "note": "세계 최고 피트 수치"
+        }
+      ]
+    },
+    {
+      "brand": "Kilchoman",
+      "kr": "킬호만",
+      "cat": "Peated Islay",
+      "country": "Scotland",
+      "icon": "🔥",
+      "exps": [
+        {
+          "en": "Machir Bay",
+          "kr": "마키어 베이",
+          "p": 4,
+          "note": "팜 디스틸러리"
+        },
+        {
+          "en": "Sanaig",
+          "kr": "사나이그",
+          "p": 4,
+          "note": "셰리 비중"
+        },
+        {
+          "en": "100% Islay",
+          "kr": "100% 아일라",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Bunnahabhain",
+      "kr": "부나하벤",
+      "cat": "Peated Islay",
+      "country": "Scotland",
+      "icon": "🔥",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "무피트, 셰리"
+        },
+        {
+          "en": "Stiùireadair",
+          "kr": "스투라다",
+          "p": 3,
+          "note": "NAS 셰리"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Johnnie Walker",
+      "kr": "조니워커",
+      "cat": "Blended Scotch",
+      "country": "Scotland",
+      "icon": "🍾",
+      "exps": [
+        {
+          "en": "Black Label 12",
+          "kr": "블랙 라벨 12",
+          "p": 2,
+          "note": "블렌디드 기준점"
+        },
+        {
+          "en": "Double Black",
+          "kr": "더블 블랙",
+          "p": 2,
+          "note": "피트 강화"
+        },
+        {
+          "en": "Green Label 15",
+          "kr": "그린 라벨 15",
+          "p": 3,
+          "note": "블렌디드 몰트"
+        },
+        {
+          "en": "Gold Label Reserve",
+          "kr": "골드 라벨 리저브",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "Blue Label",
+          "kr": "블루 라벨",
+          "p": 5,
+          "note": "플래그십"
+        }
+      ]
+    },
+    {
+      "brand": "Chivas Regal",
+      "kr": "시바스 리갈",
+      "cat": "Blended Scotch",
+      "country": "Scotland",
+      "icon": "🍾",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "Extra 13",
+          "kr": "엑스트라 13",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 3,
+          "note": "85 테이스팅 노트"
+        },
+        {
+          "en": "25",
+          "kr": "25년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Ballantine’s",
+      "kr": "발렌타인",
+      "cat": "Blended Scotch",
+      "country": "Scotland",
+      "icon": "🍾",
+      "exps": [
+        {
+          "en": "Finest",
+          "kr": "파이니스트",
+          "p": 1,
+          "note": ""
+        },
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "17",
+          "kr": "17년",
+          "p": 4,
+          "note": "명성 높은 블렌드"
+        },
+        {
+          "en": "21",
+          "kr": "21년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Dewar’s",
+      "kr": "듀어스",
+      "cat": "Blended Scotch",
+      "country": "Scotland",
+      "icon": "🍾",
+      "exps": [
+        {
+          "en": "12 Double Aged",
+          "kr": "12 더블 에이지드",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "15",
+          "kr": "15년",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Monkey Shoulder",
+      "kr": "몽키 숄더",
+      "cat": "Blended Scotch",
+      "country": "Scotland",
+      "icon": "🍾",
+      "exps": [
+        {
+          "en": "Original",
+          "kr": "오리지널",
+          "p": 2,
+          "note": "칵테일 강자"
+        },
+        {
+          "en": "Smokey Monkey",
+          "kr": "스모키 몽키",
+          "p": 2,
+          "note": "피트"
+        }
+      ]
+    },
+    {
+      "brand": "Compass Box",
+      "kr": "컴파스 박스",
+      "cat": "Blended Scotch",
+      "country": "Scotland",
+      "icon": "🍾",
+      "exps": [
+        {
+          "en": "Spice Tree",
+          "kr": "스파이스 트리",
+          "p": 4,
+          "note": "블렌디드 몰트"
+        },
+        {
+          "en": "The Peat Monster",
+          "kr": "피트 몬스터",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "Orchard House",
+          "kr": "오차드 하우스",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Famous Grouse",
+      "kr": "페이머스 그라우스",
+      "cat": "Blended Scotch",
+      "country": "Scotland",
+      "icon": "🍾",
+      "exps": [
+        {
+          "en": "Finest",
+          "kr": "파이니스트",
+          "p": 1,
+          "note": ""
+        },
+        {
+          "en": "Smoky Black",
+          "kr": "스모키 블랙",
+          "p": 1,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Royal Salute",
+      "kr": "로얄 살루트",
+      "cat": "Blended Scotch",
+      "country": "Scotland",
+      "icon": "🍾",
+      "exps": [
+        {
+          "en": "21",
+          "kr": "21년",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "The Malts Blend",
+          "kr": "몰츠 블렌드",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Buffalo Trace",
+      "kr": "버팔로 트레이스",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "Bourbon",
+          "kr": "버번",
+          "p": 2,
+          "note": "가성비 표준"
+        },
+        {
+          "en": "Single Barrel",
+          "kr": "싱글 배럴",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Maker’s Mark",
+      "kr": "메이커스 마크",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "Original",
+          "kr": "오리지널",
+          "p": 2,
+          "note": "밀 버번, 붉은 왁스"
+        },
+        {
+          "en": "46",
+          "kr": "46",
+          "p": 3,
+          "note": "프렌치 오크 스테이브"
+        },
+        {
+          "en": "Cask Strength",
+          "kr": "캐스크 스트렝스",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Woodford Reserve",
+      "kr": "우드포드 리저브",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "Distiller’s Select",
+          "kr": "디스틸러스 셀렉트",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "Double Oaked",
+          "kr": "더블 오크드",
+          "p": 3,
+          "note": "2차 뉴오크 숙성"
+        },
+        {
+          "en": "Rye",
+          "kr": "라이",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Four Roses",
+      "kr": "포 로지스",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "Small Batch",
+          "kr": "스몰 배치",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "Single Barrel",
+          "kr": "싱글 배럴",
+          "p": 3,
+          "note": "고도수"
+        },
+        {
+          "en": "Small Batch Select",
+          "kr": "스몰 배치 셀렉트",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Wild Turkey",
+      "kr": "와일드터키",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "101",
+          "kr": "101",
+          "p": 2,
+          "note": "50.5%, 클래식"
+        },
+        {
+          "en": "Rare Breed",
+          "kr": "레어 브리드",
+          "p": 3,
+          "note": "배럴 프루프"
+        },
+        {
+          "en": "Russell’s Reserve 10",
+          "kr": "러셀 리저브 10",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "Longbranch",
+          "kr": "롱브랜치",
+          "p": 3,
+          "note": "오크+숯 여과"
+        }
+      ]
+    },
+    {
+      "brand": "Knob Creek",
+      "kr": "놉 크릭",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "9",
+          "kr": "9년",
+          "p": 3,
+          "note": "진한 스몰배치"
+        },
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "Single Barrel",
+          "kr": "싱글 배럴",
+          "p": 3,
+          "note": "120 프루프"
+        }
+      ]
+    },
+    {
+      "brand": "Elijah Craig",
+      "kr": "일라이저 크레이그",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "Small Batch",
+          "kr": "스몰 배치",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "Barrel Proof",
+          "kr": "배럴 프루프",
+          "p": 4,
+          "note": "컬트 배치"
+        },
+        {
+          "en": "18 Single Barrel",
+          "kr": "18 싱글 배럴",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Jim Beam",
+      "kr": "짐 빔",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "Black",
+          "kr": "블랙",
+          "p": 1,
+          "note": ""
+        },
+        {
+          "en": "Devil’s Cut",
+          "kr": "데블스 컷",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "Bonded",
+          "kr": "본디드",
+          "p": 2,
+          "note": "100 프루프"
+        }
+      ]
+    },
+    {
+      "brand": "Blanton’s",
+      "kr": "블랑톤",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "Original Single Barrel",
+          "kr": "오리지널 싱글 배럴",
+          "p": 4,
+          "note": "말 마개"
+        },
+        {
+          "en": "Gold",
+          "kr": "골드",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "Straight From The Barrel",
+          "kr": "스트레이트 프롬 배럴",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Eagle Rare",
+      "kr": "이글 레어",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 3,
+          "note": "가성비 인기"
+        },
+        {
+          "en": "17",
+          "kr": "17년",
+          "p": 5,
+          "note": "BTAC 한정"
+        }
+      ]
+    },
+    {
+      "brand": "W.L. Weller",
+      "kr": "와일러",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "Special Reserve",
+          "kr": "스페셜 리저브",
+          "p": 3,
+          "note": "밀 버번"
+        },
+        {
+          "en": "Antique 107",
+          "kr": "앤티크 107",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Angel’s Envy",
+      "kr": "엔젤스 엔비",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "Port Finish",
+          "kr": "포트 피니시",
+          "p": 3,
+          "note": "포트 캐스크 마감"
+        },
+        {
+          "en": "Cask Strength",
+          "kr": "캐스크 스트렝스",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "1792",
+      "kr": "1792",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "Small Batch",
+          "kr": "스몰 배치",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "Full Proof",
+          "kr": "풀 프루프",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "Bottled in Bond",
+          "kr": "보틀드 인 본드",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Old Forester",
+      "kr": "올드 포레스터",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "86",
+          "kr": "86 프루프",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "100",
+          "kr": "100 프루프",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "1920",
+          "kr": "1920",
+          "p": 3,
+          "note": "115 프루프"
+        }
+      ]
+    },
+    {
+      "brand": "Basil Hayden",
+      "kr": "베이질 헤이든",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "Original",
+          "kr": "오리지널",
+          "p": 3,
+          "note": "라이 비중 높음, 가벼움"
+        },
+        {
+          "en": "Toast",
+          "kr": "토스트",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Evan Williams",
+      "kr": "에반 윌리엄스",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "Black",
+          "kr": "블랙",
+          "p": 1,
+          "note": "가성비 데일리"
+        },
+        {
+          "en": "Bottled in Bond",
+          "kr": "보틀드 인 본드",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "Single Barrel",
+          "kr": "싱글 배럴",
+          "p": 2,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Bulleit",
+      "kr": "불렛",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "Bourbon",
+          "kr": "버번",
+          "p": 2,
+          "note": "하이 라이 매시빌"
+        },
+        {
+          "en": "Rye",
+          "kr": "라이",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Henry McKenna",
+      "kr": "헨리 맥케나",
+      "cat": "Bourbon",
+      "country": "USA",
+      "icon": "🌽",
+      "exps": [
+        {
+          "en": "10 Single Barrel",
+          "kr": "10 싱글 배럴",
+          "p": 3,
+          "note": "보틀드 인 본드"
+        }
+      ]
+    },
+    {
+      "brand": "Jack Daniel’s",
+      "kr": "잭 다니엘스",
+      "cat": "Tennessee",
+      "country": "USA",
+      "icon": "🎸",
+      "exps": [
+        {
+          "en": "Old No.7",
+          "kr": "올드 No.7",
+          "p": 2,
+          "note": "숯 여과(링컨 카운티)"
+        },
+        {
+          "en": "Gentleman Jack",
+          "kr": "젠틀맨 잭",
+          "p": 2,
+          "note": "이중 숯 여과"
+        },
+        {
+          "en": "Single Barrel Select",
+          "kr": "싱글 배럴 셀렉트",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "Bonded",
+          "kr": "본디드",
+          "p": 2,
+          "note": "100 프루프"
+        }
+      ]
+    },
+    {
+      "brand": "George Dickel",
+      "kr": "조지 디켈",
+      "cat": "Tennessee",
+      "country": "USA",
+      "icon": "🎸",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "Bottled in Bond",
+          "kr": "보틀드 인 본드",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Michter’s",
+      "kr": "미치터스",
+      "cat": "Rye",
+      "country": "USA",
+      "icon": "🌾",
+      "exps": [
+        {
+          "en": "US-1 Rye",
+          "kr": "US-1 라이",
+          "p": 4,
+          "note": "싱글 배럴"
+        },
+        {
+          "en": "US-1 Bourbon",
+          "kr": "US-1 버번",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "10 Rye",
+          "kr": "10 라이",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "WhistlePig",
+      "kr": "위슬피그",
+      "cat": "Rye",
+      "country": "USA",
+      "icon": "🌾",
+      "exps": [
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 4,
+          "note": "100% 라이"
+        },
+        {
+          "en": "12 Old World",
+          "kr": "12 올드 월드",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "15",
+          "kr": "15년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Sazerac",
+      "kr": "세이저락",
+      "cat": "Rye",
+      "country": "USA",
+      "icon": "🌾",
+      "exps": [
+        {
+          "en": "Rye",
+          "kr": "라이",
+          "p": 3,
+          "note": "뉴올리언스 클래식"
+        },
+        {
+          "en": "18 (BTAC)",
+          "kr": "18 BTAC",
+          "p": 5,
+          "note": "한정"
+        }
+      ]
+    },
+    {
+      "brand": "Rittenhouse",
+      "kr": "리튼하우스",
+      "cat": "Rye",
+      "country": "USA",
+      "icon": "🌾",
+      "exps": [
+        {
+          "en": "Bottled in Bond",
+          "kr": "보틀드 인 본드",
+          "p": 3,
+          "note": "칵테일 표준"
+        }
+      ]
+    },
+    {
+      "brand": "High West",
+      "kr": "하이웨스트",
+      "cat": "Rye",
+      "country": "USA",
+      "icon": "🌾",
+      "exps": [
+        {
+          "en": "Double Rye",
+          "kr": "더블 라이",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "Rendezvous Rye",
+          "kr": "랑데부 라이",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Yamazaki",
+      "kr": "야마자키",
+      "cat": "Japanese",
+      "country": "Japan",
+      "icon": "🎎",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 5,
+          "note": "산토리 플래그십"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "Distiller’s Reserve",
+          "kr": "디스틸러스 리저브",
+          "p": 4,
+          "note": "NAS"
+        }
+      ]
+    },
+    {
+      "brand": "Hakushu",
+      "kr": "하쿠슈",
+      "cat": "Japanese",
+      "country": "Japan",
+      "icon": "🎎",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 5,
+          "note": "상쾌한 그린 노트"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "Distiller’s Reserve",
+          "kr": "디스틸러스 리저브",
+          "p": 4,
+          "note": "NAS"
+        }
+      ]
+    },
+    {
+      "brand": "Hibiki",
+      "kr": "히비키",
+      "cat": "Japanese",
+      "country": "Japan",
+      "icon": "🎎",
+      "exps": [
+        {
+          "en": "Japanese Harmony",
+          "kr": "재패니즈 하모니",
+          "p": 4,
+          "note": "블렌디드"
+        },
+        {
+          "en": "17",
+          "kr": "17년",
+          "p": 5,
+          "note": "단종, 전설"
+        },
+        {
+          "en": "21",
+          "kr": "21년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Nikka",
+      "kr": "닛카",
+      "cat": "Japanese",
+      "country": "Japan",
+      "icon": "🎎",
+      "exps": [
+        {
+          "en": "From The Barrel",
+          "kr": "프롬 더 배럴",
+          "p": 3,
+          "note": "51.4%, 가성비 명작"
+        },
+        {
+          "en": "Days",
+          "kr": "데이즈",
+          "p": 3,
+          "note": "블렌디드"
+        },
+        {
+          "en": "Coffey Grain",
+          "kr": "커피 그레인",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "Taketsuru",
+          "kr": "타케츠루",
+          "p": 4,
+          "note": "퓨어 몰트"
+        }
+      ]
+    },
+    {
+      "brand": "Yoichi",
+      "kr": "요이치",
+      "cat": "Japanese",
+      "country": "Japan",
+      "icon": "🎎",
+      "exps": [
+        {
+          "en": "Single Malt",
+          "kr": "싱글 몰트",
+          "p": 5,
+          "note": "닛카, 해양 피트"
+        }
+      ]
+    },
+    {
+      "brand": "Miyagikyo",
+      "kr": "미야기쿄",
+      "cat": "Japanese",
+      "country": "Japan",
+      "icon": "🎎",
+      "exps": [
+        {
+          "en": "Single Malt",
+          "kr": "싱글 몰트",
+          "p": 5,
+          "note": "닛카, 화사한 과일"
+        }
+      ]
+    },
+    {
+      "brand": "Suntory",
+      "kr": "산토리",
+      "cat": "Japanese",
+      "country": "Japan",
+      "icon": "🎎",
+      "exps": [
+        {
+          "en": "Toki",
+          "kr": "토키",
+          "p": 3,
+          "note": "하이볼용 블렌디드"
+        },
+        {
+          "en": "Kakubin",
+          "kr": "카쿠빈",
+          "p": 2,
+          "note": "대중적"
+        }
+      ]
+    },
+    {
+      "brand": "Chichibu",
+      "kr": "치치부",
+      "cat": "Japanese",
+      "country": "Japan",
+      "icon": "🎎",
+      "exps": [
+        {
+          "en": "The First Ten",
+          "kr": "더 퍼스트 텐",
+          "p": 5,
+          "note": "벤처, 컬트"
+        },
+        {
+          "en": "IPA Cask",
+          "kr": "IPA 캐스크",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Mars",
+      "kr": "마르스",
+      "cat": "Japanese",
+      "country": "Japan",
+      "icon": "🎎",
+      "exps": [
+        {
+          "en": "Komagatake",
+          "kr": "코마가타케",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "Cosmo",
+          "kr": "코스모",
+          "p": 4,
+          "note": "블렌디드 몰트"
+        }
+      ]
+    },
+    {
+      "brand": "Jameson",
+      "kr": "제임슨",
+      "cat": "Irish",
+      "country": "Ireland",
+      "icon": "☘️",
+      "exps": [
+        {
+          "en": "Original",
+          "kr": "오리지널",
+          "p": 2,
+          "note": "삼중증류 블렌디드"
+        },
+        {
+          "en": "Black Barrel",
+          "kr": "블랙 배럴",
+          "p": 2,
+          "note": "더블 차 배럴"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "Caskmates Stout",
+          "kr": "캐스크메이트 스타우트",
+          "p": 2,
+          "note": "스타우트 캐스크"
+        }
+      ]
+    },
+    {
+      "brand": "Redbreast",
+      "kr": "레드브레스트",
+      "cat": "Irish",
+      "country": "Ireland",
+      "icon": "☘️",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 4,
+          "note": "싱글 팟 스틸 명작"
+        },
+        {
+          "en": "15",
+          "kr": "15년",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "Lustau",
+          "kr": "루스타우",
+          "p": 4,
+          "note": "셰리 마감"
+        },
+        {
+          "en": "21",
+          "kr": "21년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Green Spot",
+      "kr": "그린 스팟",
+      "cat": "Irish",
+      "country": "Ireland",
+      "icon": "☘️",
+      "exps": [
+        {
+          "en": "Original",
+          "kr": "오리지널",
+          "p": 4,
+          "note": "싱글 팟 스틸"
+        },
+        {
+          "en": "Château Léoville Barton",
+          "kr": "레오빌 바르통",
+          "p": 5,
+          "note": "보르도 마감"
+        }
+      ]
+    },
+    {
+      "brand": "Bushmills",
+      "kr": "부시밀즈",
+      "cat": "Irish",
+      "country": "Ireland",
+      "icon": "☘️",
+      "exps": [
+        {
+          "en": "Original",
+          "kr": "오리지널",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "10 Single Malt",
+          "kr": "10 싱글 몰트",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "16 Single Malt",
+          "kr": "16 싱글 몰트",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Teeling",
+      "kr": "틸링",
+      "cat": "Irish",
+      "country": "Ireland",
+      "icon": "☘️",
+      "exps": [
+        {
+          "en": "Small Batch",
+          "kr": "스몰 배치",
+          "p": 3,
+          "note": "럼 캐스크"
+        },
+        {
+          "en": "Single Grain",
+          "kr": "싱글 그레인",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "Single Malt",
+          "kr": "싱글 몰트",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Tullamore D.E.W.",
+      "kr": "털러모어 듀",
+      "cat": "Irish",
+      "country": "Ireland",
+      "icon": "☘️",
+      "exps": [
+        {
+          "en": "Original",
+          "kr": "오리지널",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "12 Special Reserve",
+          "kr": "12 스페셜 리저브",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Connemara",
+      "kr": "코네마라",
+      "cat": "Irish",
+      "country": "Ireland",
+      "icon": "☘️",
+      "exps": [
+        {
+          "en": "Peated",
+          "kr": "피티드",
+          "p": 3,
+          "note": "드문 아이리시 피트"
+        },
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Writers’ Tears",
+      "kr": "라이터스 티어스",
+      "cat": "Irish",
+      "country": "Ireland",
+      "icon": "☘️",
+      "exps": [
+        {
+          "en": "Copper Pot",
+          "kr": "코퍼 팟",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "Red Head",
+          "kr": "레드 헤드",
+          "p": 3,
+          "note": "셰리"
+        }
+      ]
+    },
+    {
+      "brand": "Crown Royal",
+      "kr": "크라운 로얄",
+      "cat": "Canadian",
+      "country": "Canada",
+      "icon": "🍁",
+      "exps": [
+        {
+          "en": "Deluxe",
+          "kr": "디럭스",
+          "p": 2,
+          "note": ""
+        },
+        {
+          "en": "Northern Harvest Rye",
+          "kr": "노던 하베스트 라이",
+          "p": 2,
+          "note": "세계 최고 위스키 선정 이력"
+        },
+        {
+          "en": "XR",
+          "kr": "XR",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Canadian Club",
+      "kr": "캐나디안 클럽",
+      "cat": "Canadian",
+      "country": "Canada",
+      "icon": "🍁",
+      "exps": [
+        {
+          "en": "1858",
+          "kr": "1858",
+          "p": 1,
+          "note": ""
+        },
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 2,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Lot No.40",
+      "kr": "로트 40",
+      "cat": "Canadian",
+      "country": "Canada",
+      "icon": "🍁",
+      "exps": [
+        {
+          "en": "Rye",
+          "kr": "라이",
+          "p": 3,
+          "note": "100% 호밀"
+        }
+      ]
+    },
+    {
+      "brand": "Kavalan",
+      "kr": "카발란",
+      "cat": "World",
+      "country": "Taiwan",
+      "icon": "🌏",
+      "exps": [
+        {
+          "en": "Classic",
+          "kr": "클래식",
+          "p": 4,
+          "note": "코어 라인"
+        },
+        {
+          "en": "Concertmaster Port",
+          "kr": "콘서트마스터 포트",
+          "p": 4,
+          "note": "포트 캐스크 마감"
+        },
+        {
+          "en": "Podium",
+          "kr": "포디움",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "Distillery Select No.1",
+          "kr": "디스틸러리 셀렉트 No.1",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "Triple Sherry",
+          "kr": "트리플 셰리",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "Port Oak",
+          "kr": "포트 오크",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "Solist Vinho Barrique",
+          "kr": "솔리스트 비노 바리크",
+          "p": 5,
+          "note": "2015 세계 최고 싱글몰트"
+        },
+        {
+          "en": "Solist ex-Bourbon",
+          "kr": "솔리스트 엑스버번",
+          "p": 5,
+          "note": "싱글 캐스크, 캐스크 스트렝스"
+        },
+        {
+          "en": "Solist Sherry",
+          "kr": "솔리스트 셰리",
+          "p": 5,
+          "note": "싱글 캐스크 셰리밤"
+        },
+        {
+          "en": "Solist Amontillado",
+          "kr": "솔리스트 아몬티야도",
+          "p": 5,
+          "note": "희귀 셰리"
+        },
+        {
+          "en": "Solist Fino",
+          "kr": "솔리스트 피노",
+          "p": 5,
+          "note": ""
+        },
+        {
+          "en": "Solist Port",
+          "kr": "솔리스트 포트",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Amrut",
+      "kr": "암룻",
+      "cat": "World",
+      "country": "India",
+      "icon": "🌏",
+      "exps": [
+        {
+          "en": "Fusion",
+          "kr": "퓨전",
+          "p": 3,
+          "note": "인도+스코틀랜드 보리"
+        },
+        {
+          "en": "Peated",
+          "kr": "피티드",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "Cask Strength",
+          "kr": "캐스크 스트렝스",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Paul John",
+      "kr": "폴 존",
+      "cat": "World",
+      "country": "India",
+      "icon": "🌏",
+      "exps": [
+        {
+          "en": "Brilliance",
+          "kr": "브릴리언스",
+          "p": 3,
+          "note": "무피트"
+        },
+        {
+          "en": "Edited",
+          "kr": "에디티드",
+          "p": 3,
+          "note": "살짝 피트"
+        },
+        {
+          "en": "Bold",
+          "kr": "볼드",
+          "p": 3,
+          "note": "피트"
+        }
+      ]
+    },
+    {
+      "brand": "Mackmyra",
+      "kr": "맥미라",
+      "cat": "World",
+      "country": "Sweden",
+      "icon": "🌏",
+      "exps": [
+        {
+          "en": "Brukswhisky",
+          "kr": "브루크위스키",
+          "p": 4,
+          "note": ""
+        },
+        {
+          "en": "Svensk Ek",
+          "kr": "스벤스크 에크",
+          "p": 4,
+          "note": "스웨덴 오크"
+        }
+      ]
+    },
+    {
+      "brand": "Penderyn",
+      "kr": "펜더린",
+      "cat": "World",
+      "country": "Wales",
+      "icon": "🌏",
+      "exps": [
+        {
+          "en": "Madeira",
+          "kr": "마데이라",
+          "p": 4,
+          "note": "웨일스"
+        },
+        {
+          "en": "Legend",
+          "kr": "레전드",
+          "p": 3,
+          "note": ""
+        },
+        {
+          "en": "Sherrywood",
+          "kr": "셰리우드",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Starward",
+      "kr": "스타워드",
+      "cat": "World",
+      "country": "Australia",
+      "icon": "🌏",
+      "exps": [
+        {
+          "en": "Nova",
+          "kr": "노바",
+          "p": 4,
+          "note": "호주 레드와인 캐스크"
+        },
+        {
+          "en": "Two-Fold",
+          "kr": "투폴드",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Milk & Honey",
+      "kr": "밀크 앤 허니",
+      "cat": "World",
+      "country": "Israel",
+      "icon": "🌏",
+      "exps": [
+        {
+          "en": "Classic",
+          "kr": "클래식",
+          "p": 4,
+          "note": "이스라엘 텔아비브"
+        },
+        {
+          "en": "Elements Sherry",
+          "kr": "엘리먼츠 셰리",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Three Ships",
+      "kr": "쓰리 십스",
+      "cat": "World",
+      "country": "S.Africa",
+      "icon": "🌏",
+      "exps": [
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 4,
+          "note": "남아공 싱글몰트"
+        }
+      ]
+    },
+    {
+      "brand": "Ki One",
+      "kr": "기원",
+      "cat": "World",
+      "country": "Korea",
+      "icon": "🇰🇷",
+      "exps": [
+        {
+          "en": "Batch 1 (Virgin Oak)",
+          "kr": "배치 1 버진오크",
+          "p": 3,
+          "note": "한국 최초 싱글몰트 정규 배치, 버진 아메리칸 오크"
+        },
+        {
+          "en": "Batch 2 (Bourbon)",
+          "kr": "배치 2 버번",
+          "p": 3,
+          "note": "버번 캐스크 숙성"
+        },
+        {
+          "en": "Batch 3 (Sherry)",
+          "kr": "배치 3 셰리",
+          "p": 4,
+          "note": "올로로소 셰리 혹스헤드, 균형 호평"
+        },
+        {
+          "en": "Tiger Edition",
+          "kr": "호랑이 에디션",
+          "p": 5,
+          "note": "셰리 캐스크, 초기 한정판"
+        },
+        {
+          "en": "Unicorn Edition",
+          "kr": "유니콘 에디션",
+          "p": 5,
+          "note": "피트/스모키 한정판"
+        },
+        {
+          "en": "Eagle Edition",
+          "kr": "독수리 에디션",
+          "p": 5,
+          "note": "버진 오크, 묵직한 바닐라"
+        }
+      ]
+    },
+    {
+      "brand": "Kim Chang Soo",
+      "kr": "김창수 위스키",
+      "cat": "World",
+      "country": "Korea",
+      "icon": "🇰🇷",
+      "exps": [
+        {
+          "en": "Gimpo First Edition",
+          "kr": "김포 더 퍼스트",
+          "p": 5,
+          "note": "3년 숙성 첫 정규 제품, 출시 1분 완판"
+        },
+        {
+          "en": "Early Batch",
+          "kr": "초기 배치",
+          "p": 5,
+          "note": "아일라식 피트+셰리를 한국식 재해석"
+        }
+      ]
+    },
+    {
+      "brand": "Hwayo",
+      "kr": "화요",
+      "cat": "World",
+      "country": "Korea",
+      "icon": "🇰🇷",
+      "exps": [
+        {
+          "en": "XP",
+          "kr": "XP",
+          "p": 2,
+          "note": "쌀 증류·버진 오크 숙성, 곡물 단맛과 과일향"
+        }
+      ]
+    },
+    {
+      "brand": "Cardhu",
+      "kr": "카듀",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "조니워커의 핵심 몰트, 부드럽고 깔끔"
+        },
+        {
+          "en": "15",
+          "kr": "15년",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Speyburn",
+      "kr": "스페이번",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 2,
+          "note": "가성비 스페이사이드 입문"
+        },
+        {
+          "en": "15",
+          "kr": "15년",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Tamdhu",
+      "kr": "탐두",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "100% 셰리 캐스크 숙성"
+        },
+        {
+          "en": "15",
+          "kr": "15년",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Glen Grant",
+      "kr": "글렌그란트",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "가볍고 사과향, 이탈리아에서 인기"
+        },
+        {
+          "en": "The Major’s Reserve",
+          "kr": "메이저스 리저브",
+          "p": 2,
+          "note": "NAS 입문용"
+        },
+        {
+          "en": "15 Batch Strength",
+          "kr": "15년 배치 스트렝스",
+          "p": 4,
+          "note": "50% ABV, 논칠필터드. 애호가들이 손꼽는 가성비"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Edradour",
+      "kr": "에드라두어",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 4,
+          "note": "스코틀랜드 최소 규모급 증류소, 리치한 셰리"
+        }
+      ]
+    },
+    {
+      "brand": "Deanston",
+      "kr": "딘스톤",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "꿀·몰트 캐릭터"
+        },
+        {
+          "en": "Virgin Oak",
+          "kr": "버진 오크",
+          "p": 2,
+          "note": "버진 아메리칸 오크 마감, 가성비"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "anCnoc",
+      "kr": "아녹",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "녹두빈 증류소, 깔끔하고 시트러스"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Tomintoul",
+      "kr": "토민톨",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "10",
+          "kr": "10년",
+          "p": 2,
+          "note": "\"부드러운 스페이사이드\""
+        },
+        {
+          "en": "16",
+          "kr": "16년",
+          "p": 3,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Craigellachie",
+      "kr": "크래겔라키",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "13",
+          "kr": "13년",
+          "p": 3,
+          "note": "유황향·묵직한 올드스쿨 스타일"
+        },
+        {
+          "en": "17",
+          "kr": "17년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Glenrothes",
+      "kr": "글렌로시스",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "셰리 캐스크, 둥근 과일"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 5,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Fettercairn",
+      "kr": "페터케언",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "열대과일·트로피컬"
+        },
+        {
+          "en": "16",
+          "kr": "16년",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Loch Lomond",
+      "kr": "로크로몬드",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "디 오픈 공식 위스키"
+        },
+        {
+          "en": "18",
+          "kr": "18년",
+          "p": 4,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "brand": "Glenkinchie",
+      "kr": "글렌킨치",
+      "cat": "Scotch Single Malt",
+      "country": "Scotland",
+      "icon": "🥃",
+      "exps": [
+        {
+          "en": "12",
+          "kr": "12년",
+          "p": 3,
+          "note": "로우랜드, 가볍고 꽃향"
+        },
+        {
+          "en": "Distillers Edition",
+          "kr": "디스틸러스 에디션",
+          "p": 4,
+          "note": "아몬티야도 마감"
+        }
+      ]
+    }
+  ],
+  "distillery": {
+    "1792": {
+      "founded": 1879,
+      "region": "켄터키, 미국",
+      "character": "바튼 1792 증류소의 하이라이 버번. 켄터키 주 승격 연도(1792)에서 이름.",
+      "style": "스파이스·카라멜·오렌지·오크. 스파이시하고 진함."
+    },
+    "Macallan": {
+      "founded": 1824,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "\"위스키계의 롤스로이스\". 셰리 오크 숙성의 대명사이자 세계에서 가장 비싼 위스키 기록을 다수 보유.",
+      "style": "말린 과일·오렌지 껍질·초콜릿·오크 스파이스. 묵직하고 풀바디한 셰리 스타일.",
+      "trivia": "2019년 맥캘란 1926 (60년 숙성)이 소더비 경매에서 약 150만 파운드에 낙찰돼 세계에서 가장 비싼 위스키 기록을 세웠다. \"위스키계의 롤스로이스\"라는 별명도 여기서 나왔다."
+    },
+    "Glenfiddich": {
+      "founded": 1887,
+      "region": "스페이사이드(더프타운), 스코틀랜드",
+      "character": "세계에서 가장 많이 팔린 싱글몰트. 삼각형 병이 상징이며 자체 쿠퍼리지(통 공방) 보유.",
+      "style": "서양배·풋사과·꿀·부드러운 오크. 가볍고 상쾌한 입문 친화적 스타일.",
+      "trivia": "\"밸런타인데이에 태어난 위스키\". 1887년 크리스마스에 첫 원액이 흘렀고, 지금도 윌리엄 그랜트 가문이 5대째 독립 소유 중이다. 세계 최초로 싱글몰트를 하나의 카테고리로 적극 마케팅한 증류소이기도 하다."
+    },
+    "Glenlivet": {
+      "founded": 1824,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "스페이사이드 위스키의 원형을 세운 증류소. 첫 합법 면허 증류소 중 하나.",
+      "style": "꽃향·시트러스·바닐라. 매끈하고 균형 잡힌 클래식 스페이사이드.",
+      "trivia": "밀조가 판치던 시절 1824년 최초로 합법 면허를 받은 증류소. 화가 난 이웃 밀주업자들의 위협 때문에 창업자 조지 스미스는 권총을 차고 다녔다는 일화가 전해진다."
+    },
+    "Balvenie": {
+      "founded": 1892,
+      "region": "스페이사이드(더프타운), 스코틀랜드",
+      "character": "글렌피딕과 한 부지. 자체 몰팅 플로어를 유지하는 몇 안 되는 증류소. 몰트마스터 데이비드 스튜어트로 유명.",
+      "style": "꿀·바닐라·오렌지. 이중 캐스크(더블우드) 마감으로 부드럽고 풍부함.",
+      "trivia": "스코틀랜드에서 자체 몰팅 플로어를 유지하는 극소수 증류소 중 하나. 전설적 몰트마스터 데이비드 스튜어트는 60년 넘게 근무하며 \"캐스크 피니시\"(이중 숙성) 기법을 대중화한 인물이다."
+    },
+    "Glenmorangie": {
+      "founded": 1843,
+      "region": "하이랜드(테인), 스코틀랜드",
+      "character": "스코틀랜드에서 가장 키 큰 증류기(약 5m). 캐스크 피니시 혁신을 이끈 빌 럼스덴 박사.",
+      "style": "복숭아·시트러스·바닐라. 섬세하고 우아하며 마감 캐스크로 다채로운 변주.",
+      "trivia": "스코틀랜드에서 가장 키 큰 증류기(약 5.14m, \"기린\"이라는 별명)를 쓴다. 놀랍게도 이 증류기는 원래 진(gin) 증류소에서 중고로 사온 것이 우연히 가장 커진 것인데, 결과가 너무 좋아 지금껏 모양을 바꾸지 않는다. 현재 루이비통(LVMH) 소유."
+    },
+    "Dalmore": {
+      "founded": 1839,
+      "region": "하이랜드(알니스), 스코틀랜드",
+      "character": "12갈래 뿔 사슴 엠블럼. 셰리·마데이라 등 화려한 캐스크 매링으로 유명한 럭셔리 지향.",
+      "style": "오렌지 마멀레이드·초콜릿·커피·건포도. 진하고 오일리한 셰리 스타일.",
+      "trivia": "상징인 12갈래 뿔 사슴은 13세기 스코틀랜드 왕 알렉산더 3세를 성난 수사슴으로부터 구한 매켄지 가문의 문장에서 왔다."
+    },
+    "GlenDronach": {
+      "founded": 1826,
+      "region": "하이랜드, 스코틀랜드",
+      "character": "\"셰리 밤(sherry bomb)\"의 대표. PX·올로로소 셰리 캐스크 숙성 고수.",
+      "style": "검은 과일·가죽·초콜릿·향신료. 짙고 묵직한 셰리 폭탄."
+    },
+    "Aberlour": {
+      "founded": 1879,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "프랑스에서 특히 사랑받는 셰리 스타일. 아부나흐는 캐스크 스트렝스 셰리로 컬트적 인기.",
+      "style": "건포도·스파이스·다크초콜릿. 리치한 올로로소 셰리 캐릭터."
+    },
+    "GlenAllachie": {
+      "founded": 1967,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "2017년 빌리 워커가 인수 후 급부상. 다양한 셰리 캐스크 운용으로 재평가.",
+      "style": "셰리·오크·건과일. 진하고 스파이시."
+    },
+    "Glenfarclas": {
+      "founded": 1836,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "6대째 가족 소유 독립 증류소. 직화 증류와 올로로소 셰리 숙성 전통 고수. 가성비 셰리로 명성.",
+      "style": "셰리·크리스마스 케이크·견과. 전통적이고 진한 셰리.",
+      "trivia": "1836년부터 6대째 그랜트 가문이 소유한 몇 안 되는 완전 독립 증류소. 대기업에 팔지 않고 직화 증류 전통을 고수하는 것으로 유명하다."
+    },
+    "Highland Park": {
+      "founded": 1798,
+      "region": "오크니 제도, 스코틀랜드",
+      "character": "스코틀랜드 최북단 증류소. 히더 피트와 셰리 숙성의 균형이 시그니처.",
+      "style": "은은한 스모크·꿀·히더·셰리. 균형 잡힌 복합미.",
+      "trivia": "바이킹의 후예를 자처하는 오크니 제도의 최북단 증류소. 지금도 자체 몰팅 플로어에서 히더가 섞인 피트로 몰트를 건조한다."
+    },
+    "Oban": {
+      "founded": 1794,
+      "region": "웨스트 하이랜드, 스코틀랜드",
+      "character": "항구 마을 오반의 작은 증류소. 하이랜드와 아일라 사이의 경계적 풍미.",
+      "style": "바닷바람·시트러스·은은한 스모크. 짭짤하고 균형 잡힌 스타일."
+    },
+    "Springbank": {
+      "founded": 1828,
+      "region": "캠벨타운, 스코틀랜드",
+      "character": "몰팅부터 병입까지 전 과정을 한 부지에서. 캠벨타운의 자존심으로 컬트적 팬층.",
+      "style": "짭짤함·오일리·은은한 피트·과일. 복합적이고 개성 강함.",
+      "trivia": "몰팅부터 병입까지 100% 자체 공정을 한 부지에서 수행하는 유일한 스카치 증류소. 생산량이 적어 출시 때마다 오픈런이 벌어진다."
+    },
+    "Singleton": {
+      "founded": 1972,
+      "region": "스페이사이드/하이랜드, 스코틀랜드",
+      "character": "디아지오가 더프타운·글렌둘란·글렌오드 증류소 원액을 시장별로 내놓는 브랜드.",
+      "style": "부드럽고 달콤한 과일·몰트. 접근성 좋은 스타일."
+    },
+    "Glengoyne": {
+      "founded": 1833,
+      "region": "하이랜드/로우랜드 경계, 스코틀랜드",
+      "character": "피트를 전혀 쓰지 않는 느린 증류. 셰리 캐스크 숙성 강조.",
+      "style": "무피트·셰리·건과일·견과. 클린하고 셰리 지향."
+    },
+    "Aberfeldy": {
+      "founded": 1896,
+      "region": "하이랜드(퍼스셔), 스코틀랜드",
+      "character": "듀어스 블렌드의 심장. \"골든 드램\"이라 불리는 꿀 같은 풍미.",
+      "style": "꿀·바닐라·스파이스. 부드럽고 달콤한 하이랜드."
+    },
+    "BenRiach": {
+      "founded": 1898,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "무피트/피트, 다양한 캐스크를 넘나드는 실험적 스페이사이드. 빌리 워커 재건 후 재평가.",
+      "style": "과일·꿀·때때로 스모크. 다채롭고 현대적."
+    },
+    "Tomatin": {
+      "founded": 1897,
+      "region": "하이랜드, 스코틀랜드",
+      "character": "한때 스코틀랜드 최대 생산 규모. 부드럽고 접근성 좋은 하이랜드.",
+      "style": "사과·바닐라·은은한 오크. 가볍고 편안함."
+    },
+    "Arran": {
+      "founded": 1995,
+      "region": "아란 섬, 스코틀랜드",
+      "character": "아란 섬의 현대적 신생 증류소. 클린한 스피릿과 셰리 캐스크로 빠르게 자리매김.",
+      "style": "시트러스·과일·크림. 밝고 깨끗한 스타일."
+    },
+    "Old Pulteney": {
+      "founded": 1826,
+      "region": "하이랜드(윅), 스코틀랜드",
+      "character": "\"해양성 몰트(maritime malt)\". 항구 도시 윅의 짭짤한 풍미.",
+      "style": "바다 소금·시트러스·오크. 짭짤하고 드라이."
+    },
+    "Auchentoshan": {
+      "founded": 1823,
+      "region": "로우랜드, 스코틀랜드",
+      "character": "스코틀랜드에서 드물게 삼중 증류를 고수. 가볍고 깨끗한 로우랜드 스타일.",
+      "style": "시트러스·아몬드·바닐라. 라이트하고 매끈함.",
+      "trivia": "스코틀랜드에서 거의 유일하게 모든 원액을 삼중 증류하는 로우랜드 증류소. 그래서 다른 스카치보다 유독 가볍고 깨끗하다."
+    },
+    "Mortlach": {
+      "founded": 1823,
+      "region": "스페이사이드(더프타운), 스코틀랜드",
+      "character": "\"더프타운의 야수\". 2.81회라는 독특한 복합 증류로 묵직한 육향(meaty) 스타일.",
+      "style": "고기·건과일·셰리·스파이스. 진하고 강건함."
+    },
+    "Cragganmore": {
+      "founded": 1869,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "복합적인 향으로 정평. 디아지오 클래식 몰트 시리즈의 스페이사이드 대표.",
+      "style": "몰트·꽃·은은한 스모크·건과. 섬세하고 복합적."
+    },
+    "Dalwhinnie": {
+      "founded": 1897,
+      "region": "하이랜드(스코틀랜드 최고지대), 스코틀랜드",
+      "character": "스코틀랜드에서 가장 높고 추운 증류소 중 하나. 느린 숙성.",
+      "style": "꿀·히더·바닐라·은은한 피트. 부드럽고 달콤함."
+    },
+    "Ardbeg": {
+      "founded": 1815,
+      "region": "아일라, 스코틀랜드",
+      "character": "피트 애호가의 성지. 강렬한 스모크에도 밸런스를 잃지 않는 것으로 유명. 열성 팬 커뮤니티.",
+      "style": "타르·훈연·레몬·다크초콜릿. 강렬하지만 균형 잡힌 피트.",
+      "trivia": "전 세계에 열성 팬클럽 \"아드벡 위원회(Ardbeg Committee)\" 회원이 수십만 명. 2011년에는 숙성 실험을 위해 위스키 원액을 국제우주정거장(ISS)으로 보내 무중력 숙성 연구를 하기도 했다."
+    },
+    "Laphroaig": {
+      "founded": 1815,
+      "region": "아일라, 스코틀랜드",
+      "character": "\"호불호의 끝판왕\". 소독약·요오드로 표현되는 강한 의약품 향이 시그니처.",
+      "style": "약냄새·훈제·해조·소금. 강렬하고 개성 극단적.",
+      "trivia": "싱글몰트 중 유일하게 영국 왕실 워런트(Royal Warrant)를 받은 증류소. 찰스 3세(당시 찰스 왕세자)가 1994년 수여했고 \"세계 최고의 위스키\"라 평했다. 그는 특히 라프로익 15년을 아낀다. \"Friends of Laphroaig\"에 가입하면 아일라의 1제곱피트 땅을 평생 임대해준다."
+    },
+    "Lagavulin": {
+      "founded": 1816,
+      "region": "아일라, 스코틀랜드",
+      "character": "\"아일라의 왕\". 긴 증류와 숙성으로 깊고 우아한 피트를 완성.",
+      "style": "짙은 훈연·셰리·타르·달콤함. 깊고 원만한 피트.",
+      "trivia": "미국 시트콤 '팍스 앤 레크리에이션'의 캐릭터 론 스완슨이 즐겨 마시는 위스키로 나오며 컬트적 인기를 얻었다. 배우 닉 오퍼먼과 협업한 에디션도 출시됐다."
+    },
+    "Bowmore": {
+      "founded": 1779,
+      "region": "아일라, 스코틀랜드",
+      "character": "아일라에서 가장 오래된 증류소. 바다에 면한 전설의 No.1 볼트 숙성고.",
+      "style": "훈연·바다소금·트로피컬 과일·셰리. 균형 잡힌 피트.",
+      "trivia": "1779년 설립된 아일라 최고령 증류소. 바다에 면한 전설의 \"No.1 볼트\" 숙성고는 바닷물이 벽을 때리는 위치에 있어 짭짤한 해양 풍미를 입힌다는 이야기가 있다."
+    },
+    "Talisker": {
+      "founded": 1830,
+      "region": "스카이 섬, 스코틀랜드",
+      "character": "스카이 섬 유일의 전통 증류소. \"바다의 폭발\"이라 불리는 후추 같은 스파이스.",
+      "style": "후추·훈연·바다소금·시트러스. 스파이시하고 짭짤함.",
+      "trivia": "소설 '보물섬'의 작가 로버트 루이스 스티븐슨이 \"위스키의 왕\"이라 칭송했다. 스카이 섬 유일의 전통 증류소로, 파도 소리를 들으며 숙성된다."
+    },
+    "Caol Ila": {
+      "founded": 1846,
+      "region": "아일라, 스코틀랜드",
+      "character": "아일라 최대 생산량. 조니워커 블렌드의 스모키 백본. 상대적으로 깔끔한 피트.",
+      "style": "훈연·레몬·바다·올리브. 클린하고 상쾌한 피트."
+    },
+    "Bruichladdich": {
+      "founded": 1881,
+      "region": "아일라, 스코틀랜드",
+      "character": "무피트(라디)부터 세계 최강 피트(옥토모어)까지 오가는 실험적 증류소.",
+      "style": "라디는 클린·꽃향, 포트샬럿/옥토모어는 강한 훈연. 폭넓은 스펙트럼.",
+      "trivia": "옥토모어(Octomore)는 피트 수치(페놀 ppm)가 세계에서 가장 높은 위스키 시리즈로, 일부 배치는 300ppm을 넘는다(일반 피트 위스키의 6~8배). \"울트라 헤비 피트\"를 표방한다."
+    },
+    "Kilchoman": {
+      "founded": 2005,
+      "region": "아일라, 스코틀랜드",
+      "character": "아일라의 \"팜 디스틸러리\". 보리 재배부터 병입까지 농장에서 일관 생산.",
+      "style": "상큼한 훈연·시트러스·바닐라. 젊고 활기찬 피트."
+    },
+    "Bunnahabhain": {
+      "founded": 1881,
+      "region": "아일라, 스코틀랜드",
+      "character": "아일라답지 않게 주로 무피트. 셰리 숙성과 견과류 풍미로 차별화.",
+      "style": "무피트·셰리·견과·건과. 부드럽고 리치함."
+    },
+    "Johnnie Walker": {
+      "founded": 1820,
+      "region": "블렌디드, 스코틀랜드",
+      "character": "세계에서 가장 많이 팔리는 스카치 위스키 브랜드. \"Keep Walking\" 걷는 신사 로고.",
+      "style": "라벨별로 상이하나 대체로 균형·훈연·과일. 블렌딩의 정석."
+    },
+    "Chivas Regal": {
+      "founded": 1801,
+      "region": "블렌디드, 스코틀랜드",
+      "character": "프리미엄 블렌디드의 대명사. 스트라스아일라 몰트를 중심으로 부드러운 블렌드.",
+      "style": "꿀·과일·바닐라. 매끄럽고 부드러움."
+    },
+    "Ballantine’s": {
+      "founded": 1827,
+      "region": "블렌디드, 스코틀랜드",
+      "character": "유럽 판매 1위 블렌디드. 17년은 블렌디드의 클래식으로 꼽힘.",
+      "style": "꿀·오크·꽃향. 우아하고 균형 잡힘."
+    },
+    "Dewar’s": {
+      "founded": 1846,
+      "region": "블렌디드, 스코틀랜드",
+      "character": "미국 판매 1위 블렌디드. \"더블 에이징\"(블렌딩 후 재숙성) 공법.",
+      "style": "꿀·바닐라·부드러운 과일. 매끈함."
+    },
+    "Monkey Shoulder": {
+      "founded": 2005,
+      "region": "블렌디드 몰트, 스코틀랜드",
+      "character": "세 스페이사이드 몰트를 섞은 블렌디드 몰트. 칵테일·하이볼 강자.",
+      "style": "바닐라·꿀·오렌지. 부드럽고 믹싱 친화적."
+    },
+    "Compass Box": {
+      "founded": 2000,
+      "region": "블렌디드/블렌디드 몰트, 스코틀랜드",
+      "character": "존 글레이저가 세운 \"위스키 메이커\". 창의적 블렌딩과 투명한 정보 공개로 유명.",
+      "style": "블렌드별 상이. 스파이스(스파이스 트리)부터 피트(피트 몬스터)까지."
+    },
+    "Famous Grouse": {
+      "founded": 1896,
+      "region": "블렌디드, 스코틀랜드",
+      "character": "스코틀랜드 내수 1위 블렌디드. 하이랜드 파크·맥캘란 몰트를 사용.",
+      "style": "몰트·꿀·과일. 가볍고 대중적."
+    },
+    "Royal Salute": {
+      "founded": 1953,
+      "region": "블렌디드, 스코틀랜드",
+      "character": "엘리자베스 2세 대관식 기념 출시. 최소 21년 숙성 럭셔리 블렌드.",
+      "style": "풍부한 과일·초콜릿·오크. 묵직하고 고급스러움."
+    },
+    "Buffalo Trace": {
+      "founded": 1773,
+      "region": "켄터키, 미국",
+      "character": "미국에서 가장 오래된 연속 가동 증류소 중 하나. 가성비 버번의 표준.",
+      "style": "바닐라·카라멜·오크·약간의 스파이스. 부드럽고 균형 잡힘.",
+      "trivia": "미국에서 가장 오래 연속 가동된 증류소 중 하나로, 금주법 시대에도 \"의료용\" 명목으로 합법 생산을 이어갔다. 전설의 파피 반 윙클도 이곳에서 나온다."
+    },
+    "Maker’s Mark": {
+      "founded": 1958,
+      "region": "켄터키, 미국",
+      "character": "붉은 왁스로 밀봉한 병이 상징. 호밀 대신 밀을 쓴 부드러운 \"휘티드 버번\".",
+      "style": "바닐라·카라멜·부드러운 곡물. 순하고 달콤함.",
+      "trivia": "손으로 병을 붉은 왁스에 담가 밀봉하는 전통을 지금도 유지한다. 병마다 왁스가 흘러내린 모양이 다 달라 \"세상에 같은 병은 없다\"."
+    },
+    "Woodford Reserve": {
+      "founded": 1812,
+      "region": "켄터키, 미국",
+      "character": "켄터키 더비 공식 버번. 구리 팟 스틸 삼중 증류로 정교한 풍미.",
+      "style": "말린 과일·바닐라·토피·스파이스. 복합적이고 매끈함."
+    },
+    "Four Roses": {
+      "founded": 1888,
+      "region": "켄터키, 미국",
+      "character": "2가지 매시빌 × 5가지 효모 = 10가지 레시피를 조합하는 독특한 시스템.",
+      "style": "과일·꽃·꿀·스파이스. 부드럽고 다층적.",
+      "trivia": "2가지 매시빌 × 5가지 효모 = 10가지 레시피를 조합한다. 이름은 창업자가 청혼한 여인이 \"승낙하면 장미 코사지를 달고 오겠다\"고 한 데서 유래했다는 로맨틱한 전설이 있다."
+    },
+    "Wild Turkey": {
+      "founded": 1869,
+      "region": "켄터키, 미국",
+      "character": "전설의 마스터 디스틸러 지미 러셀 부자. 고도수·하이라이 스타일 고수.",
+      "style": "카라멜·오크·바닐라·스파이스. 진하고 힘있음.",
+      "trivia": "마스터 디스틸러 지미 러셀은 60년 넘게 근무해 \"버번의 부처(Buddha of Bourbon)\"로 불린다. 그의 아들 에디까지 부자가 함께 위스키를 만든다."
+    },
+    "Knob Creek": {
+      "founded": 1992,
+      "region": "켄터키, 미국",
+      "character": "짐 빔의 스몰배치 프리미엄 라인. 진한 오크와 풀바디.",
+      "style": "오크·카라멜·너트·스파이스. 묵직하고 진함."
+    },
+    "Elijah Craig": {
+      "founded": 1789,
+      "region": "켄터키, 미국",
+      "character": "\"버번의 아버지\"로 불리는 일라이저 크레이그 목사에서 유래. 배럴 프루프가 컬트.",
+      "style": "바닐라·오크·카라멜·스모키한 스파이스. 진하고 균형 잡힘."
+    },
+    "Jim Beam": {
+      "founded": 1795,
+      "region": "켄터키, 미국",
+      "character": "세계에서 가장 많이 팔리는 버번. 빔 가문 8대째 가업.",
+      "style": "바닐라·오크·곡물·너트. 가볍고 대중적."
+    },
+    "Blanton’s": {
+      "founded": 1984,
+      "region": "켄터키, 미국",
+      "character": "세계 최초의 상업용 싱글 배럴 버번. 말과 기수 모양 병마개 컬렉션이 상징.",
+      "style": "카라멜·오렌지·바닐라·스파이스. 진하고 개성 있음.",
+      "trivia": "1984년 세계 최초의 상업용 싱글 배럴 버번. 8종의 병마개에는 경주마와 기수가 각기 다른 자세로 조각돼 있어, 모으면 경마 한 장면이 완성된다."
+    },
+    "Eagle Rare": {
+      "founded": 1975,
+      "region": "켄터키, 미국",
+      "character": "버팔로 트레이스가 만드는 10년 숙성 싱글 배럴. 가성비 명작으로 품귀.",
+      "style": "토피·오렌지·오크·허브. 복합적이고 드라이한 마무리."
+    },
+    "W.L. Weller": {
+      "founded": 1849,
+      "region": "켄터키, 미국",
+      "character": "\"휘티드 버번\"의 원조. 파피 반 윙클과 같은 매시빌로 대체재로 인기 폭발.",
+      "style": "꿀·바닐라·카라멜·부드러운 곡물. 순하고 달콤함."
+    },
+    "Angel’s Envy": {
+      "founded": 2011,
+      "region": "켄터키, 미국",
+      "character": "전설 링컨 헨더슨이 만든 포트 캐스크 마감 버번. 마감 숙성의 선구.",
+      "style": "바닐라·라즈베리·포트 와인·초콜릿. 달콤하고 매끈함."
+    },
+    "Old Forester": {
+      "founded": 1870,
+      "region": "켄터키, 미국",
+      "character": "미국 최초로 병입 판매된 버번 브랜드. 금주법 시기에도 합법 생산.",
+      "style": "카라멜·바닐라·오크·스파이스. 클래식한 버번."
+    },
+    "Basil Hayden": {
+      "founded": 1992,
+      "region": "켄터키, 미국",
+      "character": "짐 빔의 프리미엄 라인. 호밀 비중이 높아 가벼우면서 스파이시.",
+      "style": "꿀·페퍼·민트·라이 스파이스. 가볍고 부드러움."
+    },
+    "Evan Williams": {
+      "founded": 1783,
+      "region": "켄터키, 미국",
+      "character": "가성비 데일리 버번의 대표. 헤븐 힐 생산.",
+      "style": "바닐라·오크·카라멜. 순하고 무난함."
+    },
+    "Bulleit": {
+      "founded": 1987,
+      "region": "켄터키, 미국",
+      "character": "하이라이 매시빌로 스파이시한 캐릭터. 칵테일 바에서 애용.",
+      "style": "스파이스·오크·메이플·너트. 드라이하고 스파이시."
+    },
+    "Henry McKenna": {
+      "founded": 1855,
+      "region": "켄터키, 미국",
+      "character": "10년 싱글 배럴 보틀드 인 본드. 상 수상 후 품귀·가성비 명작.",
+      "style": "오크·카라멜·바닐라·스파이스. 진하고 복합적."
+    },
+    "Jack Daniel’s": {
+      "founded": 1866,
+      "region": "테네시, 미국",
+      "character": "세계에서 가장 유명한 아메리칸 위스키. 링컨 카운티 공법(숯 여과)이 시그니처.",
+      "style": "바나나·바닐라·카라멜·숯. 부드럽고 달콤함.",
+      "trivia": "매시빌을 단풍나무 숯으로 한 방울씩 여과하는 \"링컨 카운티 공법\"이 시그니처. 창업자 잭 다니엘은 금고를 발로 찼다가 생긴 상처가 덧나 사망했다는 유명한 일화가 있다."
+    },
+    "George Dickel": {
+      "founded": 1870,
+      "region": "테네시, 미국",
+      "character": "테네시 위스키의 또 다른 축. 저온 숯 여과로 더 매끈한 스타일.",
+      "style": "바닐라·미네랄·옥수수·은은한 스모크. 클린하고 부드러움."
+    },
+    "Michter’s": {
+      "founded": 1753,
+      "region": "켄터키, 미국",
+      "character": "미국에서 가장 오래된 위스키 브랜드 계보. 소량 생산 프리미엄으로 재탄생.",
+      "style": "스파이스·과일·오크·카라멜. 정교하고 균형 잡힘."
+    },
+    "WhistlePig": {
+      "founded": 2007,
+      "region": "버몬트, 미국",
+      "character": "라이 위스키 르네상스의 주역. 고숙성 100% 호밀로 프리미엄 라이 시장 개척.",
+      "style": "라이 스파이스·오렌지·카라멜·오크. 진하고 복합적."
+    },
+    "Sazerac": {
+      "founded": 1869,
+      "region": "켄터키/뉴올리언스, 미국",
+      "character": "뉴올리언스 대표 칵테일 \"사제락\"의 베이스 라이. 버팔로 트레이스 생산.",
+      "style": "클로브·페퍼·바닐라·시트러스. 스파이시하고 드라이."
+    },
+    "Rittenhouse": {
+      "founded": 1934,
+      "region": "켄터키, 미국",
+      "character": "보틀드 인 본드 라이의 표준. 바텐더들이 칵테일용으로 신뢰하는 가성비.",
+      "style": "라이 스파이스·카라멜·오크. 드라이하고 힘있음."
+    },
+    "High West": {
+      "founded": 2007,
+      "region": "유타, 미국",
+      "character": "로키산맥의 현대적 증류소. 소싱·블렌딩 라이로 개성 확보.",
+      "style": "라이 스파이스·민트·카라멜. 활기차고 복합적."
+    },
+    "Yamazaki": {
+      "founded": 1923,
+      "region": "오사카 인근, 일본",
+      "character": "일본 최초의 몰트 위스키 증류소(산토리). 재패니즈 위스키의 출발점.",
+      "style": "과일·미즈나라 오크·꿀·은은한 스모크. 섬세하고 복합적.",
+      "trivia": "1923년 산토리 창업자 토리이 신지로가 세운 일본 최초의 몰트 증류소. 위스키 명인 타케츠루 마사타카(닛카 창업자)가 초대 공장장이었다는, 일본 위스키 양대 산맥의 공통 뿌리다."
+    },
+    "Hakushu": {
+      "founded": 1973,
+      "region": "야마나시(숲속), 일본",
+      "character": "산토리의 \"숲의 증류소\". 신선하고 그린한 캐릭터로 유명.",
+      "style": "풋풋한 허브·민트·시트러스·연한 스모크. 상쾌하고 청량함."
+    },
+    "Hibiki": {
+      "founded": 1989,
+      "region": "블렌디드, 일본",
+      "character": "산토리의 프리미엄 블렌디드. 24면 병이 상징. 17년은 전설적 명성.",
+      "style": "꿀·오렌지·미즈나라·화이트초콜릿. 매끄럽고 조화로움.",
+      "trivia": "24면(面) 병은 일본의 24절기를 상징한다. 영화 '사랑도 통역이 되나요(Lost in Translation)'에서 빌 머레이가 광고하는 위스키가 바로 히비키다."
+    },
+    "Nikka": {
+      "founded": 1934,
+      "region": "홋카이도/미야기, 일본",
+      "character": "재패니즈 위스키의 아버지 타케츠루 마사타카가 세운 브랜드. 요이치·미야기쿄 증류소 운영.",
+      "style": "프롬더배럴은 진한 오크·스파이스. 힘있고 균형 잡힘.",
+      "trivia": "창업자 타케츠루 마사타카는 스코틀랜드에 유학해 위스키를 배우고 스코틀랜드인 아내 리타와 함께 귀국했다. 이 부부의 이야기는 일본 NHK 아침드라마 '맛상'으로 만들어졌다."
+    },
+    "Yoichi": {
+      "founded": 1934,
+      "region": "홋카이도, 일본",
+      "character": "닛카의 본진. 석탄 직화 증류라는 희귀 전통. 해안가 힘있는 몰트.",
+      "style": "훈연·바다소금·과일·오크. 강건하고 남성적."
+    },
+    "Miyagikyo": {
+      "founded": 1969,
+      "region": "미야기, 일본",
+      "character": "닛카의 두 번째 증류소. 요이치와 대비되는 화사하고 우아한 스타일.",
+      "style": "꽃향·과일·몰트. 섬세하고 부드러움."
+    },
+    "Suntory": {
+      "founded": 1899,
+      "region": "블렌디드, 일본",
+      "character": "일본 위스키의 종가. 토키·카쿠빈은 하이볼 문화를 이끈 대중 블렌드.",
+      "style": "가볍고 상쾌·시트러스·꿀. 하이볼에 최적."
+    },
+    "Chichibu": {
+      "founded": 2008,
+      "region": "사이타마, 일본",
+      "character": "벤처 위스키의 이치로 아쿠토가 세운 소규모 증류소. 컬트적 인기와 높은 프리미엄.",
+      "style": "과일·오크·복합적 스파이스. 정교하고 개성 강함."
+    },
+    "Mars": {
+      "founded": 1985,
+      "region": "나가노(고지대), 일본",
+      "character": "혼보 주조의 고지대 증류소. 알프스 같은 서늘한 기후에서 숙성.",
+      "style": "과일·몰트·은은한 오크. 깔끔하고 균형 잡힘."
+    },
+    "Jameson": {
+      "founded": 1780,
+      "region": "아일랜드(코크 미들턴)",
+      "character": "세계에서 가장 많이 팔리는 아이리시 위스키. 삼중 증류로 부드러움.",
+      "style": "바닐라·너트·스파이스·꿀. 매끄럽고 대중적.",
+      "trivia": "세계 판매 1위 아이리시 위스키. 창업자 존 제임슨은 스코틀랜드 출신인데 아일랜드로 건너와 위스키를 만들었다는 반전이 있다."
+    },
+    "Redbreast": {
+      "founded": 1903,
+      "region": "아일랜드(미들턴)",
+      "character": "싱글 팟 스틸 위스키의 최고봉. 아이리시 위스키 애호가의 필수품.",
+      "style": "셰리·건과일·스파이스·오일리함. 풍부하고 복합적.",
+      "trivia": "\"싱글 팟 스틸\" — 몰트와 비몰트 보리를 함께 구리 팟 스틸에서 증류하는 아일랜드 고유 방식의 최고봉. 로빈(붉은가슴울새) 애호가였던 옛 지배인의 이름에서 유래."
+    },
+    "Green Spot": {
+      "founded": 1920,
+      "region": "아일랜드(미들턴)",
+      "character": "싱글 팟 스틸의 클래식. 원래 미첼 앤 선 와인상이 병입하던 전통.",
+      "style": "과일·꿀·스파이스·오일리. 균형 잡히고 상쾌함."
+    },
+    "Bushmills": {
+      "founded": 1608,
+      "region": "북아일랜드",
+      "character": "세계에서 가장 오래된 면허 증류소(1608). 삼중 증류 싱글몰트.",
+      "style": "꿀·바닐라·과일·스파이스. 부드럽고 매끈함.",
+      "trivia": "1608년 국왕의 면허를 받은, 세계에서 가장 오래된 \"면허\" 증류소. 400년 넘게 북아일랜드에서 삼중 증류를 이어오고 있다."
+    },
+    "Teeling": {
+      "founded": 2015,
+      "region": "아일랜드(더블린)",
+      "character": "125년 만에 더블린 시내에 부활한 증류소. 럼 캐스크 등 실험적 마감.",
+      "style": "과일·바닐라·스파이스. 현대적이고 활기참."
+    },
+    "Tullamore D.E.W.": {
+      "founded": 1829,
+      "region": "아일랜드",
+      "character": "삼중 증류·삼중 블렌드(팟스틸·몰트·그레인)로 균형 강조.",
+      "style": "과일·시트러스·바닐라. 가볍고 부드러움."
+    },
+    "Connemara": {
+      "founded": 1985,
+      "region": "아일랜드",
+      "character": "드물게 피트를 쓰는 아이리시 싱글몰트. 아일랜드식 훈연.",
+      "style": "은은한 훈연·꿀·과일. 부드러운 피트."
+    },
+    "Writers’ Tears": {
+      "founded": 2009,
+      "region": "아일랜드",
+      "character": "팟스틸+몰트를 섞은 클래식 스타일. 문학의 나라 아일랜드에 대한 오마주.",
+      "style": "과일·꿀·바닐라·스파이스. 우아하고 부드러움."
+    },
+    "Crown Royal": {
+      "founded": 1939,
+      "region": "캐나다(매니토바)",
+      "character": "캐나다 판매 1위. 조지 6세의 캐나다 방문 기념 출시. 노던 하베스트 라이는 세계 최고 위스키로 선정된 이력.",
+      "style": "바닐라·과일·오크·라이 스파이스. 부드럽고 균형 잡힘.",
+      "trivia": "1939년 조지 6세 국왕 부부의 캐나다 순방을 기념해 만들어졌다. 보라색 벨벳 주머니에 담긴 병이 상징이다."
+    },
+    "Canadian Club": {
+      "founded": 1858,
+      "region": "캐나다",
+      "character": "금주법 시대 미국에 밀수되며 유명해진 캐나디안 위스키의 상징.",
+      "style": "가볍고 부드러움·바닐라·곡물. 믹싱 친화적."
+    },
+    "Lot No.40": {
+      "founded": 2012,
+      "region": "캐나다",
+      "character": "100% 호밀 팟스틸 라이. 캐나디안 라이의 부활을 이끈 컬트작.",
+      "style": "라이 스파이스·클로브·과일. 진하고 스파이시."
+    },
+    "Kavalan": {
+      "founded": 2005,
+      "region": "대만(이란현)",
+      "character": "대만 아열대 기후로 숙성이 몇 배 빠름. 2015년 세계 최고 싱글몰트, 2026년 세계 올해의 증류소 선정.",
+      "style": "열대 과일·바닐라·코코넛·셰리(솔리스트). 진하고 농축된 풍미.",
+      "trivia": "대만 아열대 기후 덕에 숙성이 스코틀랜드의 몇 배로 빠르다. 2015년 솔리스트 비노 바리크가 \"세계 최고의 싱글몰트\"에, 2026년에는 아시아 최초로 \"세계 올해의 증류소\"에 선정됐다."
+    },
+    "Amrut": {
+      "founded": 1948,
+      "region": "인도(방갈로르)",
+      "character": "인도 싱글몰트의 개척자. 고온 숙성으로 빠르고 진한 성숙.",
+      "style": "과일·오크·스파이스·때때로 피트. 진하고 강렬함."
+    },
+    "Paul John": {
+      "founded": 2012,
+      "region": "인도(고아)",
+      "character": "고아의 해안 증류소. 인도산 6줄 보리로 개성 있는 싱글몰트.",
+      "style": "꿀·초콜릿·과일·때때로 피트. 풀바디하고 부드러움."
+    },
+    "Mackmyra": {
+      "founded": 1999,
+      "region": "스웨덴",
+      "character": "스웨덴 최초의 위스키 증류소. 현지 스웨덴 오크·자작나무 훈연 등 실험.",
+      "style": "과일·바닐라·허브·연한 스모크. 깔끔하고 북유럽적."
+    },
+    "Penderyn": {
+      "founded": 2000,
+      "region": "웨일스",
+      "character": "현대 웨일스 위스키를 부활시킨 증류소. 독특한 단일 증류기 사용.",
+      "style": "과일·시트러스·바닐라. 가볍고 상쾌함."
+    },
+    "Starward": {
+      "founded": 2007,
+      "region": "호주(멜버른)",
+      "character": "호주 레드 와인 캐스크 숙성으로 개성 확립. 신세계 위스키의 기수.",
+      "style": "붉은 과일·와인·초콜릿. 풍부하고 대담함."
+    },
+    "Milk & Honey": {
+      "founded": 2012,
+      "region": "이스라엘(텔아비브)",
+      "character": "이스라엘 최초의 위스키 증류소. 지중해 기후의 빠른 숙성.",
+      "style": "과일·꿀·시트러스·스파이스. 밝고 강렬함."
+    },
+    "Three Ships": {
+      "founded": 1977,
+      "region": "남아프리카공화국",
+      "character": "아프리카 대륙을 대표하는 싱글몰트. 남반구 기후에서 숙성.",
+      "style": "과일·바닐라·오크. 부드럽고 접근성 좋음."
+    },
+    "Ki One": {
+      "founded": 2020,
+      "region": "대한민국(남양주)",
+      "character": "미국계 창업자 도정한이 세운 한국 최초의 크래프트 싱글몰트 증류소(쓰리소사이어티스). \"세 개의 사회\"(한국·미국·스코틀랜드)라는 뜻. 2023년 첫 정규 배치 출시, 국제 대회 수상.",
+      "style": "배치마다 캐스크가 달라 편차가 재미. 셰리 배치(배치3)부터 균형 호평. 오크·캐러멜·한국적 스파이스.",
+      "trivia": "한국 최초의 싱글몰트. 2020년 미국계 창업자 도정한(브라이언 도)이 남양주에 세웠고, 이름 \"세 개의 사회(Three Societies)\"는 한국·미국·스코틀랜드의 만남을 뜻한다. 국제 대회 수상으로 K-위스키 시대를 열었다."
+    },
+    "Kim Chang Soo": {
+      "founded": 2020,
+      "region": "대한민국(김포)",
+      "character": "\"한국 위스키의 닐 암스트롱\" 김창수 대표가 자신의 이름을 걸고 세운 증류소. 나무 발효조·국산 신갈나무 오크 등 실험적 시도로 컬트적 인기. 출시마다 오픈런.",
+      "style": "아일라식 피트감과 진한 셰리 풍미를 한국적으로 재해석. 스피릿 품질 호평.",
+      "trivia": "\"한국 위스키의 닐 암스트롱\". 김창수 대표가 스코틀랜드 연수 후 2020년 김포에 자기 이름을 건 증류소를 세웠다. 첫 정규작 '김포'는 출시 1분 만에 완판됐고 리셀가가 출시가의 수 배로 치솟았다."
+    },
+    "Hwayo": {
+      "founded": 2005,
+      "region": "대한민국(경기 여주)",
+      "character": "증류식 소주 명가 화요가 선보인 쌀 기반 증류주. 몰트가 아니라 국내에선 증류식 소주로 분류되나 오크 숙성으로 위스키에 가까운 캐릭터.",
+      "style": "은은한 곡물 단맛·섬세한 과일향. 아메리칸 버진 오크 숙성.",
+      "trivia": "증류식 소주 명가 화요가 쌀로 빚어 오크에 숙성한 술. 한국 주세법상으로는 \"증류식 소주\"지만 아메리칸 버진 오크 숙성 덕에 위스키에 가까운 캐릭터를 낸다."
+    },
+    "Cardhu": {
+      "founded": 1824,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "스페이사이드 최고령 증류소 중 하나. 조니워커 블렌드의 중추. 여성 창업자(헬렌 커밍)로도 유명.",
+      "style": "꿀·건과일·바닐라·약간의 스모크. 부드럽고 깔끔함.",
+      "trivia": "여성 창업자 헬렌 커밍이 밀조 시절 세관원이 오면 헛간에 붉은 깃발을 올려 이웃에게 경고했다는 일화가 있다. 조니워커 블렌드의 핵심 몰트다."
+    },
+    "Speyburn": {
+      "founded": 1897,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "계곡에 자리한 그림 같은 증류소. 가성비 스페이사이드 입문으로 인기.",
+      "style": "사과·시트러스·꿀. 가볍고 상쾌함."
+    },
+    "Tamdhu": {
+      "founded": 1897,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "전량 셰리 캐스크 숙성을 고수하는 몇 안 되는 증류소.",
+      "style": "건과일·셰리·스파이스. 진하고 달콤함."
+    },
+    "Glen Grant": {
+      "founded": 1840,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "이탈리아에서 특히 사랑받는 브랜드. 정제된 라이트 스타일. 마스터 디스틸러 데니스 말콤으로 유명.",
+      "style": "사과·시트러스·너트. 가볍고 클린함.",
+      "trivia": "이탈리아에서 압도적 판매 1위를 자랑하는 스카치. \"미스터 글렌그란트\" 데니스 말콤은 70년 넘게 이 증류소에서 일한 살아있는 전설이다."
+    },
+    "Edradour": {
+      "founded": 1825,
+      "region": "하이랜드, 스코틀랜드",
+      "character": "한때 스코틀랜드에서 가장 작은 증류소. 전통 수작업 소량 생산.",
+      "style": "리치한 셰리·크림·너트. 진하고 오일리함.",
+      "trivia": "한때 스코틀랜드에서 가장 작은 증류소로, 단 세 명이 전 과정을 수작업으로 운영하던 시절이 있었다."
+    },
+    "Deanston": {
+      "founded": 1965,
+      "region": "하이랜드, 스코틀랜드",
+      "character": "옛 방적 공장을 개조한 증류소. 자가 발전 친환경 운영. 버진 오크 마감으로 유명.",
+      "style": "꿀·몰트·바닐라·오크. 자연스럽고 균형 잡힘."
+    },
+    "anCnoc": {
+      "founded": 1894,
+      "region": "하이랜드, 스코틀랜드",
+      "character": "녹두빈(Knockdhu) 증류소가 만드는 모던 라벨. 깔끔한 스타일과 세련된 디자인.",
+      "style": "시트러스·꿀·풋과일. 상쾌하고 깨끗함."
+    },
+    "Tomintoul": {
+      "founded": 1964,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "\"부드러운 스페이사이드(The Gentle Dram)\"를 표방. 접근성 좋은 스타일.",
+      "style": "꿀·바닐라·풋과일. 부드럽고 온화함."
+    },
+    "Craigellachie": {
+      "founded": 1891,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "옛 방식(웜텁 응축)을 고수해 유황향과 육중한 바디로 개성 강함. 올드스쿨 팬층.",
+      "style": "유황·파인애플·오크·왁스. 묵직하고 개성적.",
+      "trivia": "구식 \"웜텁\" 응축 방식을 고집해 유황향과 묵직한 바디를 남긴다. 요즘 유행과 정반대로 가는 \"올드스쿨\"의 대표로 마니아층이 두텁다."
+    },
+    "Glenrothes": {
+      "founded": 1879,
+      "region": "스페이사이드, 스코틀랜드",
+      "character": "빈티지 표기 전통과 둥근 병 디자인이 상징. 셰리 캐스크 숙성 강조.",
+      "style": "셰리·바닐라·둥근 과일·스파이스. 원만하고 리치함."
+    },
+    "Fettercairn": {
+      "founded": 1824,
+      "region": "하이랜드, 스코틀랜드",
+      "character": "증류기 냉각수 분사 방식이 독특. 트로피컬한 과일 캐릭터로 재평가.",
+      "style": "파인애플·망고·토피·오크. 열대적이고 부드러움."
+    },
+    "Loch Lomond": {
+      "founded": 1964,
+      "region": "하이랜드, 스코틀랜드",
+      "character": "직선형 증류기 등 독특한 설비로 다양한 스타일 생산. 디 오픈(골프) 공식 위스키.",
+      "style": "과일·바닐라·은은한 스모크. 다채롭고 균형 잡힘.",
+      "trivia": "직선형 증류기 등 독특한 설비로 한 증류소에서 여러 스타일을 만든다. 골프 디 오픈 챔피언십의 공식 위스키다."
+    },
+    "Glenkinchie": {
+      "founded": 1837,
+      "region": "로우랜드(에든버러 인근), 스코틀랜드",
+      "character": "\"에든버러의 몰트\". 디아지오 클래식 몰트의 로우랜드 대표. 가볍고 우아함.",
+      "style": "꽃향·풀·시트러스·꿀. 가볍고 섬세함."
+    }
+  }
+}

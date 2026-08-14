@@ -1,0 +1,12 @@
+{
+  "name": "whisky-worldcup",
+  "version": "1.0.0",
+  "description": "위스키 이상형 월드컵 — 브랜드별 표현/가격대/증류소 정보를 담은 토너먼트 웹앱",
+  "private": true,
+  "scripts": {
+    "start": "node server/static-server.js",
+    "dev": "node server/static-server.js"
+  },
+  "keywords": ["whisky", "tournament", "world-cup"],
+  "license": "MIT"
+}

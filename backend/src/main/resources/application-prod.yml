@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:whiskydb}
+    driver-class-name: org.postgresql.Driver
+    username: ${DB_USERNAME:whisky}
+    password: ${DB_PASSWORD:whisky}
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      # First deploy: run once with `update` (or run data.sql manually) to
+      # seed the schema, then switch to `validate` — see SPEC B-6.
+      ddl-auto: ${JPA_DDL_AUTO:validate}
+    show-sql: false

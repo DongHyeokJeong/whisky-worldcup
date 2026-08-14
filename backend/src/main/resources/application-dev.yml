@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:whiskydb;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+    # data.sql (built from whiskies.json — see backend/README.md) must run
+    # AFTER Hibernate creates the schema from the entities.
+    defer-datasource-initialization: true
+    show-sql: false
+  sql:
+    init:
+      mode: always
